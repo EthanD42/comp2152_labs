@@ -2,7 +2,7 @@
 import random
 
 # Put all the functions into another file and import them
-import functions_lab06
+import week06.functions_lab06 as functions_lab06
 
 
 # Game Flow
